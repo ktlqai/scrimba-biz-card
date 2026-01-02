@@ -1,0 +1,48 @@
+body {
+	border: 1px red solid;
+
+	font-family: sans-serif;
+}
+
+.blue-border {
+	border: 1px dotted blue;
+}
+
+.main {
+	margin-top: 200px;
+	display: flex;
+	justify-content: space-evenly;
+
+	border-bottom: 8px solid red;
+	background: #16BAC5;
+
+	width: 500px;
+
+	padding-top: 10px;
+	padding-bottom: 10px;
+	padding-left: 20px;
+	padding-right: 20px;
+
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.picture-img {
+	width: 150px;
+	height: 200px;
+	
+}
+
+.info-wrapper {
+	color: #5863F8;
+	text-align: center;
+}
+
+.name {
+	font-weight: bolder;
+}
+
+.job-title {
+	font-weight: lighter;
+}
+
